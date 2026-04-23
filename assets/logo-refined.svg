@@ -1,0 +1,52 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="iconStroke" x1="160" y1="120" x2="470" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8ED8FF"/>
+      <stop offset="1" stop-color="#65B8EA"/>
+    </linearGradient>
+  </defs>
+  <circle cx="320" cy="320" r="300" fill="#030608"/>
+  <circle cx="320" cy="320" r="296" stroke="#A9DFFF" stroke-opacity="0.18" stroke-width="8"/>
+
+  <path
+    d="M319 331C284 304 236 265 236 213C236 176 264 148 300 148C327 148 348 161 362 185C376 161 397 148 424 148C461 148 488 176 488 213C488 269 435 308 385 347L362 365C348 377 334 388 319 400C304 388 289 377 275 365L252 346"
+    stroke="url(#iconStroke)"
+    stroke-width="16"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M321 400C381 438 407 449 432 449C455 449 473 431 473 409C473 388 458 372 437 372C416 372 402 387 402 407C402 435 425 455 450 455"
+    stroke="url(#iconStroke)"
+    stroke-width="16"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="450" cy="455" r="16" stroke="url(#iconStroke)" stroke-width="12"/>
+
+  <rect x="375" y="187" width="66" height="22" rx="5" fill="#A9DEFF"/>
+  <rect x="397" y="165" width="22" height="66" rx="5" fill="#A9DEFF"/>
+
+  <text
+    x="320"
+    y="505"
+    text-anchor="middle"
+    fill="#88CCF3"
+    font-size="92"
+    font-family="Georgia, 'Times New Roman', serif"
+    letter-spacing="1.5"
+  >
+    Schautz
+  </text>
+  <text
+    x="320"
+    y="555"
+    text-anchor="middle"
+    fill="#88CCF3"
+    font-size="40"
+    font-family="Georgia, 'Times New Roman', serif"
+    letter-spacing="8"
+  >
+    CONSULTORIA
+  </text>
+</svg>
